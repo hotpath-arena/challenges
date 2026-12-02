@@ -1,4 +1,4 @@
-<!-- perfarena-starter v1 slug=02-integer-parsing language=go target-cpu=haswell goamd64=v3 hardware-class=my-vps site=https://hotpath-arena.com -->
+<!-- perfarena-starter v1 slug=02-integer-parsing language=go target-cpu=haswell goamd64=v3 hardware-class=ref-haswell-6c site=https://hotpath-arena.com -->
 # Fast Integer Parsing: go Starter
 
 You are working on one Starter of a performance Challenge on Hotpath Arena. The
@@ -26,7 +26,7 @@ Do not edit the flags in `Makefile`: the judge ignores the file, and import refu
 
 ## What the Score is
 
-The Score is the sum, over the hidden Benchmark Inputs, of the median wall time of your program, measured in a fresh microVM on the Hardware Class `my-vps`. Your local time is not the Score. Do not tune for the public `example` input: the hidden inputs have other distributions.
+The Score is the sum, over the hidden Benchmark Inputs, of the median wall time of your program, measured in a fresh microVM on the Hardware Class `ref-haswell-6c`. Your local time is not the Score. Do not tune for the public `example` input: the hidden inputs have other distributions.
 
 When the host is not Linux on x86_64, `make` drops the CPU target and static linking and prints a note. Correctness still matches the judge; times are only comparable between your own runs.
 
