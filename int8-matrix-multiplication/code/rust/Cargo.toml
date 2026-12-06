@@ -1,0 +1,4 @@
+[package]
+name = "int8-matrix-multiplication"
+version = "0.1.0"
+edition = "2021"

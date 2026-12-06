@@ -1,0 +1,4 @@
+[package]
+name = "quantized-dot-product-q4k-q8k"
+version = "0.1.0"
+edition = "2021"
